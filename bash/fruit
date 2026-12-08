@@ -1,0 +1,28 @@
+#!/bin/bash
+
+# Tell the color of a fruit
+
+# Error message if no argument
+if [[ $# -ne 1 ]]; then
+	echo "Usage: $0 <fruit>" >&2
+	exit 1
+fi
+
+# set variablt
+fruit="$1"
+
+case "$fruit" in
+  apple)
+    echo "Red or Green"
+    ;;
+  banana)
+    echo "Yellow"
+    ;;
+  kiwi)
+    echo "Brown"
+    ;;
+  *)
+    echo "Unknown fruit: $fruit" >&2
+    exit 1
+    ;;
+esac
